@@ -1,0 +1,125 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "error.cancelled" : {
+      "comment" : "APIError.cancelled: the request task was cancelled.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The request was cancelled."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La petición se canceló."
+          }
+        }
+      }
+    },
+    "error.decoding" : {
+      "comment" : "APIError.decoding: the response body could not be decoded.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server response could not be read."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se pudo leer la respuesta del servidor."
+          }
+        }
+      }
+    },
+    "error.httpStatus" : {
+      "comment" : "APIError.httpStatus: the server responded outside the 2xx range. The argument is the HTTP status code.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server responded with status code %lld."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El servidor respondió con el código de estado %lld."
+          }
+        }
+      }
+    },
+    "error.invalidResponse" : {
+      "comment" : "APIError.invalidResponse: the response is not an HTTP response.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server returned an invalid response."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El servidor devolvió una respuesta no válida."
+          }
+        }
+      }
+    },
+    "error.invalidURL" : {
+      "comment" : "APIError.invalidURL: a valid URL could not be built for the request.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The request URL is not valid."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La URL de la petición no es válida."
+          }
+        }
+      }
+    },
+    "error.transport" : {
+      "comment" : "APIError.transport: URLSession network error.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A network error occurred. Check your connection and try again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se produjo un error de red. Comprueba tu conexión e inténtalo de nuevo."
+          }
+        }
+      }
+    },
+    "error.unknown" : {
+      "comment" : "APIError.unknown: unclassified error.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "An unexpected error occurred."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se produjo un error inesperado."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

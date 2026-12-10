@@ -1,6 +1,6 @@
 # CoreNetworking
 
-Este proyecto es un framework en iOS que permite la conexion y consumos de API de cualquier serrvicio, enfocado en la seguridad y estabilidad de URLSession. Se podrá utilizar en cualquier proyecto mediante SPM.
+Este proyecto es un framework en iOS que permite la conexion y consumos de API de cualquier servicio, enfocado en la seguridad y estabilidad de URLSession. Se podrá utilizar en cualquier proyecto mediante SPM.
 
 # Estrucutura
 

@@ -11,6 +11,7 @@ let swiftSettings: [SwiftSetting] = [
 
 let package = Package(
   name: "CoreNetworking",
+  defaultLocalization: "en",
   platforms: [
     .iOS(.v26),
     .macOS(.v27),
@@ -24,6 +25,7 @@ let package = Package(
   targets: [
     .target(
       name: "CoreNetworking",
+      resources: [.process("Resources")],
       swiftSettings: swiftSettings
     ),
     // Ejemplo de dominio (Products de DummyJSON) montado sobre la fachada. No se publica.

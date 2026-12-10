@@ -17,3 +17,41 @@ public enum APIError: Error, Sendable, Equatable {
   /// Error no clasificado.
   case unknown(description: String)
 }
+
+extension APIError: LocalizedError {
+  /// Mensaje legible en el idioma del sistema (español o inglés; inglés por defecto).
+  public var errorDescription: String? {
+    String(localized: localizedResource)
+  }
+
+  /// Recurso localizado del mensaje, resuelto contra `Localizable.xcstrings` del paquete.
+  var localizedResource: LocalizedStringResource {
+    switch self {
+    case .invalidURL:
+      LocalizedStringResource(
+        "error.invalidURL", defaultValue: "The request URL is not valid.", bundle: #bundle)
+    case .invalidResponse:
+      LocalizedStringResource(
+        "error.invalidResponse", defaultValue: "The server returned an invalid response.",
+        bundle: #bundle)
+    case .httpStatus(let code, _):
+      LocalizedStringResource(
+        "error.httpStatus", defaultValue: "The server responded with status code \(code).",
+        bundle: #bundle)
+    case .decoding:
+      LocalizedStringResource(
+        "error.decoding", defaultValue: "The server response could not be read.", bundle: #bundle)
+    case .transport:
+      LocalizedStringResource(
+        "error.transport",
+        defaultValue: "A network error occurred. Check your connection and try again.",
+        bundle: #bundle)
+    case .cancelled:
+      LocalizedStringResource(
+        "error.cancelled", defaultValue: "The request was cancelled.", bundle: #bundle)
+    case .unknown:
+      LocalizedStringResource(
+        "error.unknown", defaultValue: "An unexpected error occurred.", bundle: #bundle)
+    }
+  }
+}
