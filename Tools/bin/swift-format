@@ -1,0 +1,3 @@
+#!/bin/sh
+# swift-format del toolchain de Xcode seleccionado (xcode-select).
+exec xcrun swift-format "$@"
