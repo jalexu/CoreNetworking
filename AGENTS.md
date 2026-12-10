@@ -1,58 +1,60 @@
 # CoreNetworking
 
-Este proyecto es un framework en iOS que permite la conexion y consumos de API de cualquier servicio, enfocado en la seguridad y estabilidad de URLSession. Se podrá utilizar en cualquier proyecto mediante SPM.
+This project is an iOS framework for connecting to and consuming the API of any service, focused on the security and stability of URLSession. It can be used in any project through SPM.
 
-# Estrucutura
+# Structure
 
 Sources/
 │
-├── CoreNetworking/                  (librería pública, genérica)
+├── CoreNetworking/                  (public, generic library)
 │   ├── CoreNetworkingClient.swift   (Facade)
 │   ├── Core/
 │   │   ├── APIClient.swift
 │   │   ├── APIRequest.swift
 │   │   ├── HTTPMethod.swift
 │   │   └── APIError.swift
-│   └── Configuration/
-│       └── APIConfiguration.swift
+│   ├── Configuration/
+│   │   └── APIConfiguration.swift
+│   └── Resources/
+│       └── Localizable.xcstrings    (APIError messages in Spanish and English)
 │
-└── CoreNetworkingExample/           (ejemplo de dominio sobre la Facade, no se publica)
+└── CoreNetworkingExample/           (domain example built on the Facade, not published)
     ├── Services/
     │   └── ProductsService.swift
     └── Repositories/
         └── ProductsRepository.swift
 
-## Lenguaje y frameworks
+## Language and frameworks
 
 - Swift 6.2
-- Concurrencia estricta completa, modo nonisolated
+- Complete strict concurrency, nonisolated mode
 - Approachable Concurrency YES
 - SWIFT_STRICT_MEMORY_SAFETY YES
 
-## Comandos
+## Commands
 
-- Lint: `Tools/bin/swift-format lint --strict --recursive --parallel <CarpetaDeFuentes>`
+- Lint: `Tools/bin/swift-format lint --strict --recursive --parallel <SourcesFolder>`
 
-**Una tarea no está terminada hasta que compila sin warnings usando el MCP de Xcode, pasan todos los tests y el lint sale limpio**
+**A task is not done until it builds without warnings using the Xcode MCP, all tests pass and the lint is clean**
 
-## MCP de Xcode
+## Xcode MCP
 
-Antes de usar la herramienta del MCP oficial de Xcode, lee el SKILL `.claude/core-networking/SKILL.md`. Esta herramienta es OBLIGATORIA para los procesos de compilación, test, acceso a consola, logs, errores y toda la integración del proceso de ingeniería de software.
+Before using the official Xcode MCP tool, read the SKILL `.claude/core-networking/SKILL.md`. This tool is MANDATORY for building, testing, console access, logs, errors and the whole integration of the software engineering process.
 
-## Reglas no negociables
+## Non-negotiable rules
 
-- Cero librerías de terceros. Solo frameworks del SDK y paquetes mantenidos por Apple (por ejemplo `swift-crypto`)
-- Cero APIs deprecadas, incluidas las de deprecación blanca que el compilador no avise
-- Usa siempre la API más reciente disponible para las versiones 26 en adelante
-- El modelo de asincronía y concurrencia siempre será Async/Await
+- Zero third-party libraries. Only SDK frameworks and packages maintained by Apple (for example `swift-crypto`)
+- Zero deprecated APIs, including soft deprecations the compiler does not warn about
+- Always use the most recent API available for versions 26 and later
+- The asynchrony and concurrency model will always be Async/Await
 
 
-Si el lint salta, corrige el código. No se añaden comentarios `swift-format-ignore` sin consultar
+If the lint fails, fix the code. Do not add `swift-format-ignore` comments without asking first
 
-## Forma de trabajar
+## Way of working
 
-- Responde en español de España, de tú a tú, directo y técnico
-- No tomes NINGUNA decisión sobre cosas que no se te han pedido
-- Consulta siempre la documentación a partir del MCP de Xcode y no uses tu aprendizaje por defecto
-- Sin disculpas y sin frases de cierre
-- Al buscar documentación en la web https://developer.apple.com añade .md a la URL canónica para obtener el Markdown equivalente
+- Reply in Spanish from Spain, informally (tú), direct and technical
+- Do NOT make ANY decision about things you have not been asked for
+- Always check the documentation through the Xcode MCP and do not rely on your default training knowledge
+- No apologies and no closing phrases
+- When looking up documentation on https://developer.apple.com, append .md to the canonical URL to get the Markdown equivalent
